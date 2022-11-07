@@ -24,15 +24,18 @@ chore: 빌드 테스크 업데이트, 패키지 매니저 환경설정, 프로�
 ## commit 메시지
 title: What
 
-(body) (선택 사항) How : 방법을 설명한다.
+(body) (선택 사항) What : 커밋 안에서 어떤 작업을 구체적으로 설명한다.
 
-(footer) (선택 사항) 이슈 번호 ID
+(footer) (선택 사항) Jira ID (링크 달림)
 
-- 작성 예시
+### 작성 예시
 
-:lipstick: design: 로그인 화면 ui 리소스 추가
-
-
+> :lipstick: design: 로그인 화면 ui 리소스 추가
+> 
+> - 회원가입 버튼 추가
+> - 로그인 버튼 추가
+> 
+> JIRA-12-feature
 
 
 
