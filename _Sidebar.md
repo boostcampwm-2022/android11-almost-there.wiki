@@ -2,8 +2,8 @@
 - 
 
 # 📜 Ground rule
-- [팀 규칙](https://github.com/boostcampwm-2022/android11/wiki/팀-규칙)
-- [팀 리더](https://github.com/boostcampwm-2022/android11/wiki/리더)
+- [팀 규칙](https://github.com/boostcampwm-2022/android11/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+- [팀 리더](https://github.com/boostcampwm-2022/android11/wiki/%EB%A6%AC%EB%8D%94)
 
 # 🌎 Convention
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/android11/wiki/코딩-컨벤션)
