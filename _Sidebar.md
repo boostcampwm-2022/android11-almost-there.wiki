@@ -13,4 +13,6 @@
 **[1주차]**
 - 📆 [221107 스프린트 계획](https://github.com/boostcampwm-2022/android11/wiki/221107-스프린트-계획)
 
-
+# 💬 Daily Review
+**[1주차]**
+- 📆 [221107 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)
