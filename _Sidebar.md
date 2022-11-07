@@ -3,6 +3,7 @@
 
 # 🌎 Convention
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/android11/wiki/코딩-컨벤션)
+- [git 컨벤션](https://github.com/boostcampwm-2022/android11/wiki/git-컨벤션)
 
 # 📝 Weekly Log
 **[1주차]**
