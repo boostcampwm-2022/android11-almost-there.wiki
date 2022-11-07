@@ -1,10 +1,10 @@
 # 📜 Ground rule
 - [팀 규칙](https://github.com/boostcampwm-2022/android11/wiki/팀-규칙)
 
-# ✍️ Convention
+# 🌎 Convention
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/android11/wiki/코딩-컨벤션)
 
-# 🏃‍♂️ Weekly Log
+# 📝 Weekly Log
 **[1주차]**
 - 📆 [221107 스프린트 계획](https://github.com/boostcampwm-2022/android11/wiki/221107-스프린트-계획)
 
