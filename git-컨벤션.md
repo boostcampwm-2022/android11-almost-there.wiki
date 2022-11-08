@@ -1,4 +1,3 @@
-# Git 컨벤션
 ## title 및 emoji
 <html>
 <body>
