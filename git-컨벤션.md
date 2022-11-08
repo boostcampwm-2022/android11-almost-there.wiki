@@ -38,6 +38,31 @@ title: What
 > JIRA-12-feature
 
 
+## git branch 전략
+> 해당 [링크](https://techblog.woowahan.com/2553/)의 깃 플로우 전략을 바탕으로 진행합니다.
+
+### repository 구성
+- 현재 작성된 문서의 repository를 upstream으로 두고, 각자 fork합니다.
+- 각자 fork된 repository를 로컬로 clone 하여 작업을 진행합니다.
+
+### 브랜치
+- main : 제품으로 출시될 수 있는 브랜치
+- develop : 다음 출시 버전을 개발하는 브랜치
+- feature : 기능을 개발하는 브랜치
+
+### 브랜치 네이밍 컨벤션
+- 
+
+### 작업 방식
+1. upstream/feature/user 브랜치를 생성합니다.(feature 브랜치는 Jira의 epic을 기반으로 합니다.)
+2. feature/user에서 작업 브랜치를 생성합니다. (Jira의 티켓 하나를 작업 브랜치로 둡니다.)
+3. 생성한 브랜치들을 로컬로 가져온 후 로컬에서 작업을 진행합니다.
+5. 해당 작업 브랜치에서 작업한 내용을 커밋한 뒤 완료되면, 브랜치를 머지하지 않고 PR대기로 상태를 변경합니다.
+6. 작업 브랜치의 모든 작업이 완료되면 자신의 origin/feature/user 에 rebase 합니다.
+7. 
+origin/feature -> origin/develop -> upstream/develop (같은 기능을 혼자 작업)
+origin/feature -> upstream/feature -> upstream/develop (같은 기능을 둘 이상 작업)
+
 
 
 
