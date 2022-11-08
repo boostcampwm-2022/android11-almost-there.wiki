@@ -17,3 +17,4 @@
 # 💬 Daily Review
 **[1주차]**
 - 📆 [221107 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)
+- 📆 [221108 데일리 회고](https://github.com/boostcampwm-2022/android11-cature/wiki/221108-데일리-회고)
