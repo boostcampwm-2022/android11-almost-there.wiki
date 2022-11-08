@@ -1,5 +1,5 @@
 # 💻 Project
-- 
+- [기획](https://github.com/boostcampwm-2022/android11-cature/wiki/기획)
 
 # 📜 Ground rule
 - [팀 규칙](https://github.com/boostcampwm-2022/android11/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
