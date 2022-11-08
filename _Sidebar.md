@@ -12,7 +12,7 @@
 # 📝 Weekly Log
 **[1주차]**
 - 📆 [221107 스프린트 계획](https://github.com/boostcampwm-2022/android11/wiki/221107-스프린트-계획)
-- 🌅 1주차 Daily Scrum
+- 🌅 [1주차 Daily Scrum](https://github.com/boostcampwm-2022/android11/wiki/1주차-Daily-Scrum#2일차-221108화)
 
 # 💬 Daily Review
 **[1주차]**
