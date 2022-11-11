@@ -15,6 +15,7 @@
 **[1주차]**
 - 📆 [221107 스프린트 계획](https://github.com/boostcampwm-2022/android11/wiki/221107-스프린트-계획)
 - 🌅 [1주차 Daily Scrum](https://github.com/boostcampwm-2022/android11/wiki/1주차-Daily-Scrum#2일차-221108화)
+- 👨‍👩‍👧‍👧 [1주차 팀 & 개인 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221111-1주차-팀회고-및-개인-회고)
 
 # 💬 Daily Review
 **[1주차]**
@@ -22,6 +23,7 @@
 - 📆 [221108 데일리 회고](https://github.com/boostcampwm-2022/android11-cature/wiki/221108-데일리-회고)
 - 📆 [221109 데일리 회고](https://github.com/boostcampwm-2022/android11-cature/wiki/221109-데일리-회고)
 - 📆 [221110 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221110-데일리-회고)
+- 📆 [221111 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221111-데일리-회고)
 
 # 🔫 Mentoring
 - 📆 [221110 멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221110(목)-1차-멘토링)
