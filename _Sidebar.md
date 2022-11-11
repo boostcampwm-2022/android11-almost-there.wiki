@@ -21,6 +21,7 @@
 - 📆 [221107 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)
 - 📆 [221108 데일리 회고](https://github.com/boostcampwm-2022/android11-cature/wiki/221108-데일리-회고)
 - 📆 [221109 데일리 회고](https://github.com/boostcampwm-2022/android11-cature/wiki/221109-데일리-회고)
+- 📆 [221110 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221110-데일리-회고)
 
 # 🔫 Mentoring
 - 📆 [221110 멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221110(목)-1차-멘토링)
