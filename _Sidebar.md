@@ -12,6 +12,7 @@
 - [git 컨벤션](https://github.com/boostcampwm-2022/android11/wiki/git-컨벤션)
 
 # 🧪 기술 공유
+-[Background 기술 선택](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Background-Task-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D)
 
 # 📝 Weekly Log
 <details>
