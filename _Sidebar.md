@@ -25,7 +25,7 @@
 - 👨‍👩‍👧‍👧 [1주차 팀 & 개인 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221111-1주차-팀회고-및-개인-회고)
 
 </div>
-
+</details>
 <details>
 <summary>2주차</summary>  
 
@@ -34,7 +34,6 @@
 - 🌅 [2주차 Daily Scrum](https://github.com/boostcampwm-2022/android11/wiki/2주차-Daily-Scrum)
 
 </div>
-</details>
 </details>
 
 # 💬 Daily Review
