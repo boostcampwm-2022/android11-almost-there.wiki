@@ -2,6 +2,7 @@
 - [기획](https://github.com/boostcampwm-2022/android11-cature/wiki/기획)
 - [기존앱 분석](https://www.figma.com/file/dFkc3lrS1Fof4kZQpXcDYU/기존-앱-분석-%26-Description?node-id=0%3A1)
 - [프로토타입](https://www.figma.com/file/YPDilgNNTIPvJlOQKTn02f/프로토타입?node-id=0%3A1)
+- [feature-list](https://docs.google.com/spreadsheets/d/1a3Tad3afD5YzMb9DQ4q6zea0OXcNvQdpoPvzjYlVeg0/edit#gid=470666069)
 
 # 📜 Ground rule
 - [팀 규칙](https://github.com/boostcampwm-2022/android11/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
