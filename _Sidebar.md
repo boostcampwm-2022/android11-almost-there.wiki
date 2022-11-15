@@ -58,7 +58,7 @@
 
 <div markdown="2">  
 
-- 📆 [221114 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221114-데일리-회고)
+- 📆 [2주차 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/2주차-데일리-회고)
 
 </div>
 </details>
