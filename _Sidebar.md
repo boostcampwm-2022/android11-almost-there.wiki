@@ -69,3 +69,6 @@
 # 📢 Presentation
 - 📆 [221111 1주차 기획 발표](https://www.canva.com/design/DAFRmXUTfLo/FQ2SYjVW1q3uuecPGNS03A/view?utm_content=DAFRmXUTfLo&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 - 📆 [221115 멀티모듈 Meet up](https://www.canva.com/design/DAFR76hOKds/WxPMQsqKGd5Vd1ZK7rVANA/view?utm_content=DAFR76hOKds&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
+
+# 🔥 Issues
+- [Multi Module 도입](https://github.com/boostcampwm-2022/android11-almost-there/issues/2)
