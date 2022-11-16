@@ -54,6 +54,15 @@ title: What
 - 작업 브랜치
   - 이슈번호-브랜치이름 ('-'(하이픈)으로 구분자 사용)
 
+### 칸반 보드
+주차 별 스프린트 계획 시 backlog를 작성합니다.(이슈 작성)
+각 보드에 들어가는 내용은 다음과 같습니다.
+- BackLog : 이번 주 할 모든 이슈(주차 시작 시에 작성) <- 이슈
+- Ready : 이슈에서 설계 <- 이슈
+- In progress : 직접 개발하고 있는 상태 <- 이슈
+- In Review : PR 올리고 review 기다리는 상태 <- PR
+- Done : PR이 완료되어 merge된 상태 혹은 close된 상태 <- 이슈, PR
+
 ### 작업 방식
 1. upstream/feature/user 브랜치를 생성합니다.(feature 브랜치는 epic을 기반으로 합니다.)
 2. feature/user에서 작업 브랜치를 생성합니다.
