@@ -25,6 +25,8 @@ title: What
 
 (body) (선택 사항) What : 커밋 안에서 어떤 작업을 구체적으로 설명한다.
 
+(footer) #이슈번호
+
 ### 작성 예시
 
 > :lipstick: design: 로그인 화면 ui 리소스 추가
