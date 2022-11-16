@@ -33,7 +33,8 @@ title: What
 > 
 > - 회원가입 버튼 추가
 > - 로그인 버튼 추가
-
+> 
+> Issue #123
 
 ## git branch 전략
 > 해당 [링크](https://techblog.woowahan.com/2553/)의 깃 플로우 전략을 바탕으로 진행합니다.
