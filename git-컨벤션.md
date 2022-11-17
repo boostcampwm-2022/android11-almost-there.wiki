@@ -52,7 +52,7 @@ title: What
 - feature 브랜치
   - feature/epic
 - 작업 브랜치
-  - 이슈번호-브랜치이름 ('-'(하이픈)으로 구분자 사용)
+  - 자유롭게 ('-'(하이픈)으로 구분자 사용) ex. invite-promise
 
 ### 칸반 보드
 주차 별 스프린트 계획 시 backlog를 작성합니다.(이슈 작성)
