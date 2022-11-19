@@ -1,1 +1,37 @@
-Welcome to the android11 wiki!
+## 💻 Project
+- [기획](https://github.com/boostcampwm-2022/android11-cature/wiki/기획)
+- [기존앱 분석](https://www.figma.com/file/dFkc3lrS1Fof4kZQpXcDYU/기존-앱-분석-%26-Description?node-id=0%3A1)
+- [프로토타입](https://www.figma.com/file/YPDilgNNTIPvJlOQKTn02f/프로토타입?node-id=0%3A1)
+- [feature-list](https://docs.google.com/spreadsheets/d/1a3Tad3afD5YzMb9DQ4q6zea0OXcNvQdpoPvzjYlVeg0/edit#gid=470666069)
+
+## 📜 Ground Rule
+- [팀 규칙](https://github.com/boostcampwm-2022/android11/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+- [팀 리더](https://github.com/boostcampwm-2022/android11/wiki/%EB%A6%AC%EB%8D%94)
+
+## 🌎 Convention
+- [코딩 컨벤션](https://github.com/boostcampwm-2022/android11/wiki/코딩-컨벤션)
+- [git 컨벤션](https://github.com/boostcampwm-2022/android11/wiki/git-컨벤션)
+
+## 🧪 기술 공유
+- [Background 기술 선택](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Background-Task-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D)
+- [FireStore 기본기](https://various-health-480.notion.site/Android-FireStore-Basic-c04ca501f5cf4703b6c3888f5abc5c01)
+
+## 📝 Weekly Log
+| **주차** | **스프린트 계획** | **Daily Scrum** | **Weekly Review** |
+|:--------:|:-----------------:|:---------------:|:-----------------:|
+|   1주차  |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-스프린트-계획)|[🌅](https://github.com/boostcampwm-2022/android11/wiki/1주차-Daily-Scrum#2일차-221108화)|                   [👨‍👩‍👧‍👧](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221111-1주차-팀회고-및-개인-회고)|
+|   2주차  |[📆](https://github.com/boostcampwm-2022/android11-almost-there/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|                 [🌅](https://github.com/boostcampwm-2022/android11/wiki/2주차-Daily-Scrum)|[👨‍👩‍👧‍👧](https://github.com/boostcampwm-2022/android11-almost-there/wiki/2주차-팀회고-및-개인-회고)|
+|   3주차  |                   |                 |                   |
+|   4주차  |                   |                 |                   |
+|   5주차  |                   |                 |                   |
+|   6주차  |                   |                 |                   |
+
+## 💬 Daily Review
+| **주차** | **월** | **화** | **수** | **목** | **금** |
+|:--------:|:------:|:------:|:------:|:------:|:------:|
+|   1주차  |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)|        [📆](https://github.com/boostcampwm-2022/android11-cature/wiki/221108-데일리-회고)|        [📆](https://github.com/boostcampwm-2022/android11-cature/wiki/221109-데일리-회고)|[📆](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221110-데일리-회고)|[📆](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221111-데일리-회고)|
+|   2주차  |        |        |        |        |        |
+|   3주차  |        |        |        |        |        |
+|   4주차  |        |        |        |        |        |
+|   5주차  |        |        |        |        |        |
+|   6주차  |        |        |        |        |        |
