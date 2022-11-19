@@ -35,3 +35,13 @@
 |   4주차  |        |        |        |        |        |
 |   5주차  |        |        |        |        |        |
 |   6주차  |        |        |        |        |        |
+
+## 🔫 Mentoring
+| **주차** | **월** | **화** | **수** | **목** | **금** |
+|:--------:|:------:|:------:|:------:|:------:|:------:|
+|   1주차  |X|X|X|[📆](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221110(목)-1차-멘토링)|X|
+|   2주차  |X|[📆](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221115-%EB%A9%98%ED%86%A0%EB%A7%81)|X|[📆](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221117-%5B%EC%A7%A7%5D%EB%A9%98%ED%86%A0%EB%A7%81)|X        |
+|   3주차  |        |        |        |        |        |
+|   4주차  |        |        |        |        |        |
+|   5주차  |        |        |        |        |        |
+|   6주차  |        |        |        |        |        |
