@@ -78,3 +78,4 @@
 
 # 🔥 토론게시판
 - [Multi Module 도입](https://github.com/boostcampwm-2022/android11-almost-there/issues/2)
+- [Local.properties 적용 이슈](https://github.com/boostcampwm-2022/android11-almost-there/wiki/local.properties-%EC%A0%81%EC%9A%A9-%EC%9D%B4%EC%8A%88)
