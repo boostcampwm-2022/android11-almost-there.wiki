@@ -77,3 +77,4 @@
 
 # 🔥 Issues
 - [Multi Module 도입](https://github.com/boostcampwm-2022/android11-almost-there/issues/2)
+- [Location Update와 지도에 그리기](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Location-Update-&&-Set-On-Map-Test)
