@@ -1,1 +1,0 @@
-실시간 위치 공유를 위한 Background Task 기술 선택
