@@ -77,6 +77,9 @@ class MainActivity : AppCompatActivity() {
 }
 
 ```
+- setOnMapReadyListener 에서 맵의 Ready상태가 되어야 정상적으로 Map 을 활용할 수 있다
+
+<br/>
 <b>LocationByFusedLocationProviderService.kt
 ```kotlin
 class LocationByFusedLocationProviderService : Service() {
