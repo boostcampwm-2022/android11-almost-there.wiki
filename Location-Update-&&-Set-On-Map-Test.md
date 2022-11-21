@@ -3,6 +3,7 @@
 
 ## 적용 코드
 <b>MainActivity.kt
+
 ```kotlin
 class MainActivity : AppCompatActivity() {
     private val binding by lazy {
@@ -81,6 +82,7 @@ class MainActivity : AppCompatActivity() {
 
 <br/>
 <b>LocationByFusedLocationProviderService.kt
+
 ```kotlin
 class LocationByFusedLocationProviderService : Service() {
     override fun onBind(p0: Intent?): IBinder? = null
