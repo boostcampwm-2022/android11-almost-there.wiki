@@ -46,7 +46,7 @@
 <div markdown="2">  
 
 - 📆 
-- 🌅 
+- 🌅 [3주차 Daily Scrum] (https://github.com/boostcampwm-2022/android11-almost-there/wiki/3%EC%A3%BC%EC%B0%A8-Daily-Scrum)
 - 👨‍👩‍👧‍👧 
 
 </div>
