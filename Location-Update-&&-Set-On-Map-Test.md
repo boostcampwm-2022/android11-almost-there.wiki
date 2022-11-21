@@ -3,7 +3,7 @@
 
 ## 적용 코드
 <b>MainActivity.kt
-```
+```kotlin
 class MainActivity : AppCompatActivity() {
     private val binding by lazy {
         ActivityMainBinding.inflate(layoutInflater)
@@ -78,7 +78,7 @@ class MainActivity : AppCompatActivity() {
 
 ```
 <b>LocationByFusedLocationProviderService.kt
-```
+```kotlin
 class LocationByFusedLocationProviderService : Service() {
     override fun onBind(p0: Intent?): IBinder? = null
 
@@ -137,7 +137,7 @@ class LocationByFusedLocationProviderService : Service() {
 ```
 
 <b> activity_main.xml
-```
+```kotlin
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
