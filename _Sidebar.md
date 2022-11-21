@@ -15,6 +15,7 @@
 # 🧪 기술 공유
 - [FireStore 기본기](https://various-health-480.notion.site/Android-FireStore-Basic-c04ca501f5cf4703b6c3888f5abc5c01)
 - [Location 실시간 Update와 지도에 그리기](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Location-Update-&&-Set-On-Map-Test)
+- [AlarmManager에 대하여](https://various-health-480.notion.site/AlarmManager-debd16b22acf462f8152b8a4a2294553)
 
 # 📝 Weekly Log
 <details>
