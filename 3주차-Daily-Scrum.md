@@ -23,6 +23,10 @@
 - Firebase 구조 확정
 - 모듈 구조 전체적으로 수정
   - Data Layer와 Network Layer가 통신을 할 수 없어 Hilt 문제가 발생
+- 수진 flow 학습 및 공유
+- firebase 동작..
+- foreground service 작업
+- DB
 
 ### 수면시간
 - 호현: 6시간
