@@ -72,4 +72,4 @@ title: What
 6. 작업 브랜치를 upstream/feature-user에 rebase합니다.
 7. 작업 브랜치의 모든 작업이 완료되면 자신의 origin 작업 branch 에 push 합니다.
 8. 작업한 내용을 upstream의 feature 브랜치로 PR를 올립니다.
-9. 리뷰가 끝나고 approve를 받으면 feature branch로 rebase Merge 후 작업 상태를 '완료'로 변경합니다.
+9. 리뷰가 끝나고 approve를 받으면 feature branch로 Merge 후(⚠️Rebase 아님) 작업 상태를 '완료'로 변경합니다.
