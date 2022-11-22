@@ -32,8 +32,8 @@
 | **주차** | **월** | **화** | **수** | **목** | **금** |
 |:--------:|:------:|:------:|:------:|:------:|:------:|
 |   1주차  |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)|        [📆](https://github.com/boostcampwm-2022/android11-cature/wiki/221108-데일리-회고)|        [📆](https://github.com/boostcampwm-2022/android11-cature/wiki/221109-데일리-회고)|[📆](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221110-데일리-회고)|[📆](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221111-데일리-회고)|
-|   2주차  | |        |        |        |        |
-|   3주차  |[📆](https://github.com/boostcampwm-2022/android11/wiki/221121-데일리-회고)|        |        |        |        |
+|   2주차  |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고) |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)        |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)        |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)        |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)        |
+|   3주차  |[📆](https://github.com/boostcampwm-2022/android11/wiki/221121-데일리-회고)|[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)        |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)        |        |        |
 |   4주차  |        |        |        |        |        |
 |   5주차  |        |        |        |        |        |
 |   6주차  |        |        |        |        |        |
