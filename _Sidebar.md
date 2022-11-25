@@ -98,11 +98,11 @@
 
 <div markdown="2">  
 
-- 📆 [221128 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221128-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- 📆 [221129 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221129-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- 📆 [221130 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221130-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- 📆 [221201 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221201-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- 📆 [221202 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221201-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+- 📆 [221128 데일리 회고(미완)](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221128-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+- 📆 [221129 데일리 회고(미완)](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221129-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+- 📆 [221130 데일리 회고(미완)](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221130-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+- 📆 [221201 데일리 회고(미완)](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221201-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+- 📆 [221202 데일리 회고(미완)](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221201-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 
 
 </div>
@@ -113,7 +113,7 @@
 - 📆 [221115 멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221115-%EB%A9%98%ED%86%A0%EB%A7%81)
 - 📆 [221117 [짧]멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221117-%5B%EC%A7%A7%5D%EB%A9%98%ED%86%A0%EB%A7%81)
 - 📆 [221122 멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221122-%EB%A9%98%ED%86%A0%EB%A7%81)
-- 📆 [221129 멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221129-%EB%A9%98%ED%86%A0%EB%A7%81)
+- 📆 [221129 멘토링(미완)](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221129-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 # 📢 Presentation
 - 📆 [221111 1주차 기획 발표](https://www.canva.com/design/DAFRmXUTfLo/FQ2SYjVW1q3uuecPGNS03A/view?utm_content=DAFRmXUTfLo&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
@@ -122,6 +122,7 @@
 - 📆 [221118 2주차 기술 공유 - 백그라운드 작업 관리](https://synonymous-shrew-adf.notion.site/74dc8378e4b2414d82b0df7149d67fa4)
 - 📆 [221118 2주차 기술 공유 - 게임 시작 알려주기 어떻게 해결할까](https://various-health-480.notion.site/4912dec2ea8b462586bbad425caf9285)
 - 📆 [221125 3주차 데모 발표](https://www.canva.com/design/DAFS39n5vw0/1GiJ0zlqRb1Eto3cK8uIiw/edit)
+- 📆 [221202 4주차 데모 발표(미완)](https://www.canva.com/design/DAFS6gQXb1A/o9HxI1Kh_aLMAJiES9SGqA/edit)
 
 # 🔥 토론게시판
 - [Multi Module 도입](https://github.com/boostcampwm-2022/android11-almost-there/issues/2)
