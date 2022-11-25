@@ -105,6 +105,7 @@
 - 📆 [221118 2주차 데모 발표](https://www.canva.com/design/DAFSNWVukX0/318kK2Zu8SBdR9WtZzezMw/edit?utm_content=DAFSNWVukX0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - 📆 [221118 2주차 기술 공유 - 백그라운드 작업 관리](https://synonymous-shrew-adf.notion.site/74dc8378e4b2414d82b0df7149d67fa4)
 - 📆 [221118 2주차 기술 공유 - 게임 시작 알려주기 어떻게 해결할까](https://various-health-480.notion.site/4912dec2ea8b462586bbad425caf9285)
+- 📆 [221125 3주차 데모 발표](https://www.canva.com/design/DAFS39n5vw0/1GiJ0zlqRb1Eto3cK8uIiw/edit)
 
 # 🔥 토론게시판
 - [Multi Module 도입](https://github.com/boostcampwm-2022/android11-almost-there/issues/2)
