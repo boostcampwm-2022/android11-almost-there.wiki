@@ -29,6 +29,7 @@
   - 
 
 ## 특이사항
+- [현업 개발자 이력서 리뷰](https://www.notion.so/boostcamp-wm/8b63468293f64be2919a59c2ebed9ec4) 마감일 D-1
 
 </div>
 </details>
@@ -108,6 +109,8 @@
 ## 오늘 할 일
 
 ## 특이사항
+- 오후 5시 이력서 특강
+- 오후 7시 토스 컴퍼니데이
 
 </div>
 </details>
