@@ -50,7 +50,7 @@
 
 - 📆 [3주차 스프린트 계획](https://github.com/boostcampwm-2022/android11/wiki/3주차-스프린트-계획)
 - 🌅 [3주차 Daily Scrum](https://github.com/boostcampwm-2022/android11/wiki/3주차-Daily-Scrum)
-- 👨‍👩‍👧‍👧 
+- 👨‍👩‍👧‍👧 [3주차 팀 & 개인 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/3주차-팀회고-및-개인-회고)
 
 </div>
 </details>
