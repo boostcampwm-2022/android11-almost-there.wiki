@@ -21,6 +21,14 @@
 - 재우: 
 
 ## 주말에 한 일
+- 스프린트3에서 덜 한 작업 수행
+  - 재우 : [약속 상세 화면에서 모든 플레이어 사진을 RecyclerView에 연결](https://github.com/boostcampwm-2022/android11-almost-there/issues/27)
+  - 도명 : [약속 생성 및 참여에 사용자 식별 값 설정](https://github.com/boostcampwm-2022/android11-almost-there/issues/59)
+  - 호현 : ?
+  - 수진 : [결과화면 일부 구현(PR은 안함)](https://github.com/boostcampwm-2022/android11-almost-there/issues/29)
+- 못다한 기획
+  - [자기장 정책 수립](https://github.com/boostcampwm-2022/android11-almost-there/discussions/69)
+  - [결과 정책 수립](https://github.com/boostcampwm-2022/android11-almost-there/discussions/70)
 
 ## 오늘 할 일
 - [4주차 스프린트 계획](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D) 작성
