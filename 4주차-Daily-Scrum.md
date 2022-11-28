@@ -34,7 +34,9 @@
 - [4주차 스프린트 계획](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D) 작성
 - [Backlog](https://github.com/orgs/boostcampwm-2022/projects/98) 작성
 - 기능 구현
-  - 
+  - 수진 : 버그 수정 + 게임 결과 & 다이얼로그 ui 설계
+  - 호현 & 재우 : 게임 진행 설계 + 5분 전 알림 시작 & 게임 시작 로직 구성 시작
+  - 도명 : 약속 히스토리 설계 + 학습 키워드
 
 ## 특이사항
 ### 개인 일정
