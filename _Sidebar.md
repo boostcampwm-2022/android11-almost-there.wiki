@@ -100,6 +100,7 @@
 - 📆 [221122 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221122-데일리-회고)
 - 📆 [221123 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221123-데일리-회고)
 - 📆 [221124 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221124-데일리-회고)
+- 📆 [221125 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221125-데일리-회고)
 
 
 </div>
