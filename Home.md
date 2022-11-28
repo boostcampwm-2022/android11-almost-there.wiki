@@ -25,7 +25,7 @@
 |   1주차  |[📆](https://github.com/boostcampwm-2022/android11/wiki/221107-스프린트-계획)|[🌅](https://github.com/boostcampwm-2022/android11/wiki/1주차-Daily-Scrum#2일차-221108화)|                   [👨‍👩‍👧‍👧](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221111-1주차-팀회고-및-개인-회고)|
 |   2주차  |[📆](https://github.com/boostcampwm-2022/android11-almost-there/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)|                 [🌅](https://github.com/boostcampwm-2022/android11/wiki/2주차-Daily-Scrum)|[👨‍👩‍👧‍👧](https://github.com/boostcampwm-2022/android11-almost-there/wiki/2주차-팀회고-및-개인-회고)|
 |   3주차  |          [📆](https://github.com/boostcampwm-2022/android11/wiki/3주차-스프린트-계획)         |         [🌅](https://github.com/boostcampwm-2022/android11/wiki/3주차-Daily-Scrum)        |[👨‍👩‍👧‍👧](https://github.com/boostcampwm-2022/android11-almost-there/wiki/3주차-팀-회고-및-개인-회고)|
-|   4주차  |          [📆](https://github.com/boostcampwm-2022/android11/wiki/4주차-스프린트-계획)         |                 |                   |
+|   4주차  |          [📆](https://github.com/boostcampwm-2022/android11/wiki/4주차-스프린트-계획)         |         [🌅](https://github.com/boostcampwm-2022/android11/wiki/4주차-Daily-Scrum)        |                   |
 |   5주차  |                   |                 |                   |
 |   6주차  |                   |                 |                   |
 
