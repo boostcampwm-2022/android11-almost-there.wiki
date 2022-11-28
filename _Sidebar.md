@@ -60,7 +60,7 @@
 
 <div markdown="1">  
 
-- 📆 [4주차 스프린트 계획(미완)](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- 📆 [4주차 스프린트 계획](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - 🌅 [4주차 Daily Scrum(미완)](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-Daily-Scrum)
 - 👨‍👩‍👧‍👧 [4주차 팀 회고 및 개인 회고(미완)](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0-%EB%B0%8F-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
 
