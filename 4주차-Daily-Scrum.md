@@ -6,25 +6,25 @@
 
 # 1일차 221128(월)
 ## 💤 수면 시간 체크
-- 도명: 
-- 호현: 
-- 수진: 
-- 재우: 
+- 도명: 7시간
+- 호현: 7시간
+- 수진: 7시간
+- 재우: 6시간
 
 ## 💬 나는 이번 주에 이것만큼은 꼭 지킬거야!
 > 개발적인 요소보다는 마인드! ex. 이번 주에는 이슈 관리와 학습을 열심히 할거야
 > 
 > [지난 주 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80%ED%9A%8C%EA%B3%A0-%EB%B0%8F-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)를 참고해도 좋습니다.
-- 도명: 
-- 호현: 
-- 수진: 
-- 재우: 
+- 도명: 운동을 1주 3번 이상
+- 호현: 스쿼시 안 빠지기
+- 수진: TIL, 매일 배운 거 간단하게 한 줄이라도 정리하기
+- 재우: 스프린트 기간에 밖에 나가기(집순이 탈출)
 
 ## 주말에 한 일
 - 스프린트3에서 덜 한 작업 수행
   - 재우 : [약속 상세 화면에서 모든 플레이어 사진을 RecyclerView에 연결](https://github.com/boostcampwm-2022/android11-almost-there/issues/27)
   - 도명 : [약속 생성 및 참여에 사용자 식별 값 설정](https://github.com/boostcampwm-2022/android11-almost-there/issues/59)
-  - 호현 : ?
+  - 호현 : [재부팅시 AlarmManager 알람 재 등록 기능 구현](https://github.com/boostcampwm-2022/android11-almost-there/issues/72)
   - 수진 : [결과화면 일부 구현(PR은 안함)](https://github.com/boostcampwm-2022/android11-almost-there/issues/29)
 - 못다한 기획
   - [자기장 정책 수립](https://github.com/boostcampwm-2022/android11-almost-there/discussions/69)
@@ -38,9 +38,12 @@
 
 ## 특이사항
 ### 개인 일정
+- 오후 7시에 재우 나갈 수 있음
+
 ### 공통 일정
-- 오후 10시 ~ : ⚽ 월드컵 ⚽
+- 오후 10시 ~ 12시 : ⚽ 월드컵 ⚽
 - [현업 개발자 이력서 리뷰](https://www.notion.so/boostcamp-wm/8b63468293f64be2919a59c2ebed9ec4) 마감일 D-1
+- 월드컵 끝나고 멘토 질문 거리 1차 확인
 
 </div>
 </details>
