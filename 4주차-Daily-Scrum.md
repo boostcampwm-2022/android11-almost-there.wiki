@@ -73,6 +73,7 @@
 ## 오늘 할 일
 
 ## 특이사항
+- PM 09:30 ~ [멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221129-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 </div>
 </details>
