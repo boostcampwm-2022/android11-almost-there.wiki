@@ -18,6 +18,7 @@
 - [Location 실시간 Update와 지도에 그리기](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Location-Update-&&-Set-On-Map-Test)
 - [AlarmManager에 대하여](https://various-health-480.notion.site/AlarmManager-debd16b22acf462f8152b8a4a2294553)
 - [위치 수집, 어떤 걸 사용할까?](https://various-health-480.notion.site/1041efe96928465aa13c6f5d4cfa12dc)
+- [Service에서 Activity에 데이터를 어떻게 보낼까??](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Service%EC%97%90%EC%84%9C-Activity%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B3%B4%EB%82%BC%EA%B9%8C%3F%3F)
 
 # 📝 Weekly Log
 <details>
