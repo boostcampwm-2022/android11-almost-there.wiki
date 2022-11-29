@@ -56,23 +56,40 @@
 
 # 2일차 221129(화)
 ## 💤 수면 시간 체크
-- 도명: 
-- 호현: 
-- 수진: 
-- 재우: 
+- 도명: 6시간
+- 호현: 6시간
+- 수진: 5시간 반
+- 재우: 5시간 반
 
 ## 💬 오늘의 기분은 어떠신가요?
 > 일찍 일어나서 운동했더니 상쾌해요 / 잠을 못자서 피곤해요 / 구현 많이 못해서 불안해요 등등..
-- 도명: 
-- 호현: 
-- 수진: 
-- 재우: 
+- 도명: 피곤해요
+- 호현: 어제 축구 져서 너무 아쉽습니다
+- 수진: 너무 피곤하네요.. 잠시 끝나고 잠깐 자러가야겟어요..
+- 재우: 졸려요
 
 ## 어제 한 일
+- 수진: [날짜 버그 수정](https://github.com/boostcampwm-2022/android11-almost-there/issues/76), [결과 화면 동작 구현](https://github.com/boostcampwm-2022/android11-almost-there/issues/81) - ui 설계
+- 도명: [약속 히스토리 화면](https://github.com/boostcampwm-2022/android11-almost-there/issues/78) - 설계, 전체 ui 구현, 카드 ui 구현
+  - 이슈 : 로컬 DB에서 List를 가져와서 `onEach` 사용
+  - WorkManager
+  - 특정 1분마다 뭔가를 할 수 있는 게 필요.
+- 재우: [게임 진행 화면](https://github.com/boostcampwm-2022/android11-almost-there/issues/68) - 참여자 실시간 위치를 마커를 사용해 지도에 띄우기 작업
+- 호현: 주말에 하던 [재부팅시 AlarmManager 알람 재 등록 구현](https://github.com/boostcampwm-2022/android11-almost-there/issues/72) 완료 / [forground Service API 12이상 대응](https://github.com/boostcampwm-2022/android11-almost-there/issues/77) 중
 
 ## 오늘 할 일
+- 수진: 효과를 제외한 결과 ui 구현 / Repository에 dummy 데이터로 해보기
+- 도명: 약속 정보 표시, flow, WorkManager 이슈 관련 공부
+- 재우: 화면 보완, 위치 받아와서 서버 업데이트
+- 호현: 오늘 이슈 해결 / 현재 위치 수집, 최단 거리 소요 시간 가져오고 firestore에 업데이트
 
 ## 특이사항
+### 개인
+- PM 12:00 ~ 15:00(이동 포함) 수진 학교 수업
+- PM 02:00 ~ 04:00 호현 학교 수업
+- PM 07:50 ~ 09:20 호현 스쿼시
+
+### 공통
 - PM 09:30 ~ [멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221129-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 </div>
