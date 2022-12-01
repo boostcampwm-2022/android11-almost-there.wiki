@@ -154,13 +154,35 @@
 - 도명: 일요일 아침 스터디 제외하고는 Free
 
 ## 어제 한 일
-- 
+- 수진: Shake Test 완료, 게임 결과 로직 하는 중
+- 도명: 오픈소스 개발할 때 뭐부터 해야하는지 공부, RecyclerView ui, firestore 앱 배포 살펴봄
+- 재우: 게임 진행 로직 구현 중
+  - 실시간으로 원이 줄어들고, 캐릭터 선택 시 HP 보여주도록 구현
+  - firebase의 User 정보 데이터 클래스 구조 수정
+- 호현: BroadcastReceiver에서 하던 작업 Service 통해서 수행하는 것으로 변경, 게임 준비 알람 터치 관련 기능 구현 중
 
 ## 오늘 할 일
+- 수진: 게임 결과 로직 마무리, 목적지 마커 클릭 시 Shake 알림, 데모 발표 준비
+- 도명: 게임 tick마다 실시간으로 업로드 되는 걸 해볼 생각 or 앱 배포
+- 재우: HP대로 순위 보여주는 작업, HP 깎임
+- 호현: 게임 준비 알람 터치 관련 기능 구현 마무리, 재우와 합의해서 결정
 
 ## 특이사항
+### 개인
+- PM 07:50 ~ 09:20 호현 스쿼시
+- PM 11:00 ~ 02:00 도명 삼촌 방문
+
+### 공통
+- 오후 3시 스퀘어랩 컴퍼니데이
 - 오후 5시 이력서 특강
 - 오후 7시 토스 컴퍼니데이
+- [데모 준비](https://www.canva.com/design/DAFS6gQXb1A/o9HxI1Kh_aLMAJiES9SGqA/edit?utm_content=DAFS6gQXb1A&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+  - 저녁 12시 ~ 2시 데모 영상 마무리
+    저녁 9시부터 약간 간을 보겠습니다.
+  - ~ 12시 전까지 이슈 겪었던 거 사진 + 설명 2줄? 정도 추가해주세요
+
+## 건의 사항
+- 재우: 팀원 분들 잠 좀 자세요
 
 </div>
 </details>
