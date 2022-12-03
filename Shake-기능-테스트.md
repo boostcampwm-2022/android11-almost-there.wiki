@@ -49,10 +49,23 @@ Android 지원 기기에는 센서가 내장되어있으며 크게 3가지가 �
                       android:required="true" />
         ```
 
-### 센서 속도 제한
-
-https://developer.android.com/guide/topics/sensors/sensors_overview#sensors-rate-limiting
-
+### [센서 속도 제한](https://developer.android.com/guide/topics/sensors/sensors_overview#sensors-rate-limiting)
 - Android 12 이상에서는 데이터 새로고침 빈도를 제한한다.
     - 여기서 말하는 데이터는 `accelerometer`, `gyroscope`, `geomagnetic field sensor`
-- 새로고침 빈도 제한은
+
+### 권장 사항
+- [포그라운드에서만 센서 데이터 수집](https://developer.android.com/guide/topics/sensors/sensors_overview?hl=ko#%ED%8F%AC%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EC%97%90%EC%84%9C%EB%A7%8C-%EC%84%BC%EC%84%9C-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91)
+- 센서 리스너 등록 취소
+    - 센서 리스너 등록 되고 난 후에 Activity가 일시중지되는 경우, 센서 취소를 반드시 해야 한다.
+    - 그렇지 않으면 계속해서 데이터를 수집하고 배터리 리소스를 사용한다.
+```kotlin
+private lateinit var sensorManager: SensorManager
+...
+override fun onPause() {
+    super.onPause()
+    sensorManager.unregisterListener(this)
+}
+```
+
+### 구현
+- [테스트](https://gist.github.com/tnwlsgk1002/57ecd54a8e7c0410ee84fc93f948683c)
