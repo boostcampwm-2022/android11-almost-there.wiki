@@ -13,12 +13,18 @@
 - [코딩 컨벤션](https://github.com/boostcampwm-2022/android11/wiki/코딩-컨벤션)
 - [git 컨벤션](https://github.com/boostcampwm-2022/android11/wiki/git-컨벤션)
 
-# 🧪 기술 공유
+# ✅ 우리(woory)의 선택
 - [FireStore 기본기](https://various-health-480.notion.site/Android-FireStore-Basic-c04ca501f5cf4703b6c3888f5abc5c01)
-- [Location 실시간 Update와 지도에 그리기](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Location-Update-&&-Set-On-Map-Test)
 - [AlarmManager에 대하여](https://various-health-480.notion.site/AlarmManager-debd16b22acf462f8152b8a4a2294553)
 - [위치 수집, 어떤 걸 사용할까?](https://various-health-480.notion.site/1041efe96928465aa13c6f5d4cfa12dc)
+- [Map 및 경로 탐색 API 선택](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Map-%EB%B0%8F-%EA%B2%BD%EB%A1%9C-%ED%83%90%EC%83%89-API-%EC%84%A0%ED%83%9D)
+
+# 🧪 기술 공유
+- [Location 실시간 Update와 지도에 그리기](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Location-Update-&&-Set-On-Map-Test)
+- [Local.properties 적용 이슈](https://github.com/boostcampwm-2022/android11-almost-there/wiki/local.properties-%EC%A0%81%EC%9A%A9-%EC%9D%B4%EC%8A%88)
 - [Service에서 Activity에 데이터를 어떻게 보낼까??](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Service%EC%97%90%EC%84%9C-Activity%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B3%B4%EB%82%BC%EA%B9%8C%3F%3F)
+- [Hilt로 인한 MapView 버그](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Hilt%EB%A1%9C-%EC%9D%B8%ED%95%9C-MapView-%EB%B2%84%EA%B7%B8)
+- [Shake 기능 테스트](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Shake-%EA%B8%B0%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 
 # 📝 Weekly Log
 <details>
@@ -28,6 +34,7 @@
 - 📆 [1주차 스프린트 계획](https://github.com/boostcampwm-2022/android11/wiki/221107-스프린트-계획)
 - 🌅 [1주차 Daily Scrum](https://github.com/boostcampwm-2022/android11/wiki/1주차-Daily-Scrum#2일차-221108화)
 - 👨‍👩‍👧‍👧 [1주차 팀 & 개인 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221111-1주차-팀회고-및-개인-회고)
+- 💬 [1주차 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 
 </div>
 </details>
@@ -40,6 +47,7 @@
 - 📆 [2주차 스프린트 계획](https://github.com/boostcampwm-2022/android11-almost-there/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - 🌅 [2주차 Daily Scrum](https://github.com/boostcampwm-2022/android11/wiki/2주차-Daily-Scrum)
 - 👨‍👩‍👧‍👧 [2주차 팀 & 개인 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/2주차-팀회고-및-개인-회고)
+- 💬 [2주차 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 
 </div>
 </details>
@@ -52,6 +60,7 @@
 - 📆 [3주차 스프린트 계획](https://github.com/boostcampwm-2022/android11/wiki/3주차-스프린트-계획)
 - 🌅 [3주차 Daily Scrum](https://github.com/boostcampwm-2022/android11/wiki/3주차-Daily-Scrum)
 - 👨‍👩‍👧‍👧 [3주차 팀 & 개인 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/3주차-팀-회고-및-개인-회고)
+- 💬 [3주차 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 
 </div>
 </details>
@@ -64,6 +73,7 @@
 - 📆 [4주차 스프린트 계획](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - 🌅 [4주차 Daily Scrum](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-Daily-Scrum)
 - 👨‍👩‍👧‍👧 [4주차 팀 회고 및 개인 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0-%EB%B0%8F-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0)
+- 💬 [4주차 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 
 </div>
 </details>
@@ -74,70 +84,12 @@
 <div markdown="1">  
 
 - 📆 [5주차 스프린트 계획](https://github.com/boostcampwm-2022/android11-almost-there/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- 🌅 [5주차 Daily Scrum]()
+- 👨‍👩‍👧‍👧 [5주차 팀 회고 및 개인 회고]()
+- 💬 [5주차 데일리 회고]()
 
 </div>
-</details>
-
-# 💬 Daily Review
-<details>
-<summary>1주차</summary>
-<div markdown="1">       
-
-- 📆 [221107 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221107-데일리-회고)
-- 📆 [221108 데일리 회고](https://github.com/boostcampwm-2022/android11-cature/wiki/221108-데일리-회고)
-- 📆 [221109 데일리 회고](https://github.com/boostcampwm-2022/android11-cature/wiki/221109-데일리-회고)
-- 📆 [221110 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221110-데일리-회고)
-- 📆 [221111 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221111-데일리-회고)
-
-</div>
-</details>
-
-<details>
-<summary>2주차</summary>  
-
-<div markdown="2">  
-
-- 📆 [2주차 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/2주차-데일리-회고)
-
-</div>
-</details>
-
-<details>
-<summary>3주차</summary>  
-
-<div markdown="2">  
-
-- 📆 [221121 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221121-데일리-회고)
-- 📆 [221122 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221122-데일리-회고)
-- 📆 [221123 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221123-데일리-회고)
-- 📆 [221124 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221124-데일리-회고)
-- 📆 [221125 데일리 회고](https://github.com/boostcampwm-2022/android11/wiki/221125-데일리-회고)
-
-
-</div>
-</details>
-
-<details>
-<summary>4주차</summary>  
-
-<div markdown="2">  
-
-- 📆 [221128 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221128-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- 📆 [221129 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221129-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- 📆 [221130 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221130-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- 📆 [221201 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221201-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-- 📆 [221202 데일리 회고](https://github.com/boostcampwm-2022/android11-almost-there/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0#221201-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
-
-</div>
-</details>
-
-<details>
-<summary>5주차</summary>  
-
-<div markdown="1">  
-
-</div>
-</details>
+</details>    
 
 # 🔫 Mentoring
 - 📆 [221110 멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221110(목)-1차-멘토링)
@@ -150,11 +102,12 @@
 - 📆 [221111 1주차 기획 발표](https://www.canva.com/design/DAFRmXUTfLo/FQ2SYjVW1q3uuecPGNS03A/view?utm_content=DAFRmXUTfLo&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 - 📆 [221115 멀티모듈 Meet up](https://www.canva.com/design/DAFR76hOKds/WxPMQsqKGd5Vd1ZK7rVANA/view?utm_content=DAFR76hOKds&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 - 📆 [221118 2주차 데모 발표](https://www.canva.com/design/DAFSNWVukX0/318kK2Zu8SBdR9WtZzezMw/edit?utm_content=DAFSNWVukX0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- 📆 [221118 2주차 기술 공유 - 백그라운드 작업 관리](https://synonymous-shrew-adf.notion.site/74dc8378e4b2414d82b0df7149d67fa4)
+- 📆 [221118 2주차 기술 공유 - 백그라운드 작업 관리](https://synonymous-shrew-adf.notion.site/74dc8378e4b2414d82b0df7149d67fa4)
 - 📆 [221118 2주차 기술 공유 - 게임 시작 알려주기 어떻게 해결할까](https://various-health-480.notion.site/4912dec2ea8b462586bbad425caf9285)
 - 📆 [221125 3주차 데모 발표](https://www.canva.com/design/DAFS39n5vw0/1GiJ0zlqRb1Eto3cK8uIiw/edit)
 - 📆 [221202 4주차 데모 발표](https://www.canva.com/design/DAFS6gQXb1A/o9HxI1Kh_aLMAJiES9SGqA/view?utm_content=DAFS6gQXb1A&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 # 🔥 토론게시판
-- [Multi Module 도입](https://github.com/boostcampwm-2022/android11-almost-there/issues/2)
-- [Local.properties 적용 이슈](https://github.com/boostcampwm-2022/android11-almost-there/wiki/local.properties-%EC%A0%81%EC%9A%A9-%EC%9D%B4%EC%8A%88)
+- [Multi Module](https://github.com/boostcampwm-2022/android11-almost-there/discussions/104)
+- [자기장 정책](https://github.com/boostcampwm-2022/android11-almost-there/discussions/69)
+- [게임 결과 정책](https://github.com/boostcampwm-2022/android11-almost-there/discussions/70)
