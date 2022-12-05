@@ -19,12 +19,14 @@
 - [위치 수집, 어떤 걸 사용할까?](https://various-health-480.notion.site/1041efe96928465aa13c6f5d4cfa12dc)
 - [Map 및 경로 탐색 API 선택](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Map-%EB%B0%8F-%EA%B2%BD%EB%A1%9C-%ED%83%90%EC%83%89-API-%EC%84%A0%ED%83%9D)
 
+
 # 🧪 기술 공유
 - [Location 실시간 Update와 지도에 그리기](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Location-Update-&&-Set-On-Map-Test)
 - [Local.properties 적용 이슈](https://github.com/boostcampwm-2022/android11-almost-there/wiki/local.properties-%EC%A0%81%EC%9A%A9-%EC%9D%B4%EC%8A%88)
 - [Service에서 Activity에 데이터를 어떻게 보낼까??](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Service%EC%97%90%EC%84%9C-Activity%EC%97%90-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%B3%B4%EB%82%BC%EA%B9%8C%3F%3F)
 - [Hilt로 인한 MapView 버그](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Hilt%EB%A1%9C-%EC%9D%B8%ED%95%9C-MapView-%EB%B2%84%EA%B7%B8)
 - [Shake 기능 테스트](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Shake-%EA%B8%B0%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
+- [서버 없이 실시간 서비스 구현](https://github.com/boostcampwm-2022/android11-almost-there/wiki/%EC%84%9C%EB%B2%84-%EB%A1%9C%EC%A7%81-%EC%97%86%EC%9D%B4-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%ED%98%84)
 
 # 📝 Weekly Log
 <details>
