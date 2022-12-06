@@ -1,7 +1,7 @@
 
 # 학습 배경 및 목표
 
-# 버그 발생 : T mapView가 보이지 않아요…!
+## 버그 발생 : T mapView가 보이지 않아요…!
 
 우리 프로젝트에서는 지도가 필요해서 [T Map](https://tmapapi.sktelecom.com/main.html#android/guide/androidGuide.sample1)을 사용 중이다.
 
