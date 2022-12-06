@@ -57,6 +57,7 @@
 
 - 그리고 우리 프로그램에 바로 입혀봤다.
 - 동작 화면
+
 ![image](https://user-images.githubusercontent.com/76458724/205871269-e85d5187-3516-41ee-95ca-63c4bcb31276.png)
 
 ##  문제 발생 2 : 밑의 값은 영원히 하이라이트 되지 않는다.
