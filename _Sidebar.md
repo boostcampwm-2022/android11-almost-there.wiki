@@ -27,6 +27,7 @@
 - [Hilt로 인한 MapView 버그](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Hilt%EB%A1%9C-%EC%9D%B8%ED%95%9C-MapView-%EB%B2%84%EA%B7%B8)
 - [Shake 기능 테스트](https://github.com/boostcampwm-2022/android11-almost-there/wiki/Shake-%EA%B8%B0%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8)
 - [서버 없이 실시간 서비스 구현](https://github.com/boostcampwm-2022/android11-almost-there/wiki/%EC%84%9C%EB%B2%84-%EB%A1%9C%EC%A7%81-%EC%97%86%EC%9D%B4-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B5%AC%ED%98%84)
+- [TopItem이 강조되는 RecyclerView 만들기](https://github.com/boostcampwm-2022/android11-almost-there/wiki/TopItem%EC%9D%B4-%EA%B0%95%EC%A1%B0%EB%90%98%EB%8A%94-RecyclerView-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 # 📝 Weekly Log
 <details>
