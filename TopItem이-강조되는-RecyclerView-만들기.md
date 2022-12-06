@@ -52,7 +52,9 @@
 - 그럼 보여지는 뷰의 속성만 바꾸게 하려면 어떻게 할까?
 
 => 마지막으로 보이는 View의 index를 가지고 오자.(`findLastCompletelyVisibleItemPosition`)
+
 => 그리고 `findFirstCompletelyVisibleItemPosition` 부터 for문으로 돌려보자.
+
 ![image](https://user-images.githubusercontent.com/76458724/205852587-ebc7e0e2-327e-4d63-87ea-640ae557df90.png)
 
 - 그리고 우리 프로그램에 바로 입혀봤다.
