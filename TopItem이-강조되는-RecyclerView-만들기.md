@@ -58,10 +58,10 @@
 - 그리고 우리 프로그램에 바로 입혀봤다.
 - 동작 화면
 
-![image](https://user-images.githubusercontent.com/76458724/205871269-e85d5187-3516-41ee-95ca-63c4bcb31276.png)
+![file](https://user-images.githubusercontent.com/76458724/205872076-93c0170f-c5f9-407c-8f08-cdf6d33b8c64.gif)
 
 ##  문제 발생 2 : 밑의 값은 영원히 하이라이트 되지 않는다.
-<쓰는 중>
+
 
 ## 보완하기 : abstract 클래스로 만들기
 - 해당 View를 누구나 사용할 수 있도록 해보고 싶다!
