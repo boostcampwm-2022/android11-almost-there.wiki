@@ -90,11 +90,10 @@
 	- 첫 번째는 forEach에서 start가 0이 아니면 -1을 해준 것.
 		- 때문에 마지막 아이템은 영원히 선택될 일이 없다.
 	- 두 번째는 다음과 같은 문제 상황에서 발생한다.
-		![image](https://user-images.githubusercontent.com/76458724/205905654-62b1f3f3-d3bb-4f2e-820d-2417c41a34f1.png)
+	  ![image](https://user-images.githubusercontent.com/76458724/205905654-62b1f3f3-d3bb-4f2e-820d-2417c41a34f1.png)
 
-			- 다음과 같은 경우에는 findFirstCompletelyVisibleItemPosition()과 findLastCompletelyVisibleItemPosition()이 모두 -1이다. 완전히 보이는 아이템이 아무것도 없다.
-	 =>
-	 - 마지막 아이템은 조금이라도 보이는 Item도 되도록 바꾼다.
+	- 다음과 같은 경우에는 findFirstCompletelyVisibleItemPosition()과 findLastCompletelyVisibleItemPosition()이 모두 -1이다. 완전히 보이는 아이템이 아무것도 없다.
+	- 마지막 아이템은 조금이라도 보이는 Item도 되도록 바꾼다.
 	- for문에서 start가 되는 지점의 경우의 수를 추가한다.
 
 - 구현
