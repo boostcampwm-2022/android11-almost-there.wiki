@@ -31,9 +31,11 @@
 
 ## 문제 발생 1 : Position 문제
 - OnScrollChangeListener에서 index -> View -> ViewHolder를 호출하는 방식으로 다음처럼 구현했다.
+
 ![image](https://user-images.githubusercontent.com/76458724/205847531-c11d1c5e-cfd8-4a2e-b0f3-6efd06398dcd.png)
 - 보여지는 것만 하면 되니까 (0..childCount) 로 하면 되겠지?라고 생각했는데 결과는 이상했다.
--![이상한 동작](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/dc41f5ee-bc91-42e4-bf01-21c8de0176c1/%ED%85%8C%EC%8A%A4%ED%8A%B82.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221206%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221206T070247Z&X-Amz-Expires=86400&X-Amz-Signature=8b063b70778c26328aca22ddf8ca60a9d213fc29f4526379824044e637e1c60b&X-Amz-SignedHeaders=host&x-id=GetObject)
+
+![이상한 동작](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/dc41f5ee-bc91-42e4-bf01-21c8de0176c1/%ED%85%8C%EC%8A%A4%ED%8A%B82.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221206%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221206T070247Z&X-Amz-Expires=86400&X-Amz-Signature=8b063b70778c26328aca22ddf8ca60a9d213fc29f4526379824044e637e1c60b&X-Amz-SignedHeaders=host&x-id=GetObject)
 - 이상하게 0~4정도의 위치에 있는 것만 하이라이팅 되고 있었다.
 - 왜 9번째 아이템만 하이라이팅 됐을까?
 => 지금 각 함수의 인덱스가 정확하게 뭘 반환하는지 이해하지 못하고 있다.
@@ -48,14 +50,14 @@
 		- 때문에 ChildCount를 하면 보여지는 뷰들의 Count만 가져오게 된다.
 
 - 그럼 보여지는 뷰의 속성만 바꾸게 하려면 어떻게 할까?
-=> 마지막으로 보이는 View의 index를 가지고 오자.
-	 : `findLastCompletelyVisibleItemPosition`
+
+=> 마지막으로 보이는 View의 index를 가지고 오자.(`findLastCompletelyVisibleItemPosition`)
 => 그리고 `findFirstCompletelyVisibleItemPosition` 부터 for문으로 돌려보자.
 ![image](https://user-images.githubusercontent.com/76458724/205852587-ebc7e0e2-327e-4d63-87ea-640ae557df90.png)
 
 - 그리고 우리 프로그램에 바로 입혀봤다.
 - 동작 화면
-<추가 예정>
+![image](https://user-images.githubusercontent.com/76458724/205871269-e85d5187-3516-41ee-95ca-63c4bcb31276.png)
 
 ##  문제 발생 2 : 밑의 값은 영원히 하이라이트 되지 않는다.
 <쓰는 중>
