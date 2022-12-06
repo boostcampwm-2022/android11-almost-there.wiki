@@ -100,6 +100,7 @@
 - 📆 [221117 [짧]멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221117-%5B%EC%A7%A7%5D%EB%A9%98%ED%86%A0%EB%A7%81)
 - 📆 [221122 멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221122-%EB%A9%98%ED%86%A0%EB%A7%81)
 - 📆 [221129 멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/221129-%EB%A9%98%ED%86%A0%EB%A7%81)
+- 📆 [221206 멘토링](https://github.com/boostcampwm-2022/android11-almost-there/wiki/2212066-멘토링)
 
 # 📢 Presentation
 - 📆 [221111 1주차 기획 발표](https://www.canva.com/design/DAFRmXUTfLo/FQ2SYjVW1q3uuecPGNS03A/view?utm_content=DAFRmXUTfLo&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
