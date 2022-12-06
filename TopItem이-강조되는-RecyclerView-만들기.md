@@ -55,17 +55,53 @@
 => 마지막으로 보이는 View의 index를 가지고 오자.(`findLastCompletelyVisibleItemPosition`)
 
 => 그리고 `findFirstCompletelyVisibleItemPosition` 부터 for문으로 돌려보자.
-
 ![image](https://user-images.githubusercontent.com/76458724/205852587-ebc7e0e2-327e-4d63-87ea-640ae557df90.png)
-
+- 설명에 빠진 부분이 있는데 하이라이트된 인덱스 위에 가려지는 인덱스에도 하이라이트를 없애는 처리를 위해서 start 변수를 두었다.
 - 그리고 우리 프로그램에 바로 입혀봤다.
 - 동작 화면
 
 	![file](https://user-images.githubusercontent.com/76458724/205872076-93c0170f-c5f9-407c-8f08-cdf6d33b8c64.gif)
 
 ##  문제 발생 2 : 밑의 값은 영원히 하이라이트 되지 않는다.
+- FocusResize 처럼 밑에 간격을 어떻게 줄 수 있을까?
+1. clipToPadding=false로 두고 paddingBottom을 적용하자.
+	이렇게 됐을 경우 padding이 적용되기는 한다.
+	그러나 우리 로직 상 그것은 불가능하다.
+	=> clipToPadding을 적용한다고 하더라도 그렇게 보이도록 한 것일 뿐, 실제로는 다음과 같은 상태다.
+	(화면 추가)
+	
+	findFirstCompletelyVisibleItemPosition()를 사용해서 첫 번째 뷰인지 확인하는데, 다음과 같은 상황에서는 무조건 -1이다. 때문에 아무것도 하이라이팅 되지 않는다.
+	(그림 추가)
+2. 마지막 아이템에 margin 값을 부여하자.
+	- 가장 먼저 떠오르는 방법 : RecyclerView의 adapter에서 position 별로 margin을 준다.
+	=> 실제로 시도해봤을 때 margin이 원하지 않는 곳에서도 들어가 있다.
+	=> RecyclerView의 동작 원리 때문. 뷰가 재활용되고 있어서 RecyclerViewAdapter에서 position을 하려고 하면 된다.
+	- `itemDecoration`을 사용한다.
+		> An ItemDecoration allows the application to add a special drawing and **layout offset to specific item views** from the adapter's data set. This can be useful for drawing dividers between items, highlights, visual grouping boundaries and more. All ItemDecorations are drawn in the order they were added, before the item views (in onDraw() and after the items (in onDrawOver
+		- 실제로 itemDecoration은 divider를 줄 때 사용했었는데, offset을 줄 때도 사용할 수 있다고 한다.
+		- offset을 주기 위한 함수 `getItemOffsets`을 사용해서 다음처럼 구현했다.
+		![image](https://user-images.githubusercontent.com/76458724/205901647-5a8f2c06-a033-4aec-b872-7c710129c172.png)
 
+	- 동작 화면은 다음과 같다.(경계선 구분이 안 가서 색을 좀 입혔다)
 
+          ![ezgif com-gif-maker](https://user-images.githubusercontent.com/76458724/205902269-31cd5558-723e-4ea7-b29a-f9a6f995f22a.gif)
+- margin은 적용됐는데 마지막은 여전히 하이라이트되지 않았다. 왜일까?
+- 두 가지 원인이 있었다.
+	- 첫 번째는 forEach에서 start가 0이 아니면 -1을 해준 것.
+		- 때문에 마지막 아이템은 영원히 선택될 일이 없다.
+	- 두 번째는 다음과 같은 문제 상황에서 발생한다.
+		![image](https://user-images.githubusercontent.com/76458724/205905654-62b1f3f3-d3bb-4f2e-820d-2417c41a34f1.png)
+
+			- 다음과 같은 경우에는 findFirstCompletelyVisibleItemPosition()과 findLastCompletelyVisibleItemPosition()이 모두 -1이다. 완전히 보이는 아이템이 아무것도 없다.
+	 =>
+	 - 마지막 아이템은 조금이라도 보이는 Item도 되도록 바꾼다.
+	- for문에서 start가 되는 지점의 경우의 수를 추가한다.
+
+- 구현
+	![image](https://user-images.githubusercontent.com/76458724/205908826-9321d80e-2bf3-4e7d-9624-e07587d19aa5.png)
+- 동작 화면
+	![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/76458724/205909178-6e0d63d7-b527-4159-bf44-91317a459457.gif)
+	
 ## 보완하기 : abstract 클래스로 만들기
-- 해당 View를 누구나 사용할 수 있도록 해보고 싶다!
+- 해당 View를 상속만 받으면 사용할 수 있도록 해보고 싶다!
 - 최대한 간단하게 추가할 수 있는 방안을 고려해서 다음처럼 수정
