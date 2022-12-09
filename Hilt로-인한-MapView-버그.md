@@ -46,6 +46,8 @@ Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는
 
 > 우리 앱에서 `MapView`는 여기저기서 쓰이는데.. 항상 Hilt 관련 코드에 있던 `@AndroidEntryPoint`를 마음대로 빼줘도 되는 걸까?
 
+- 코드를 차근차근 뜯어보고, 알게 된 내용을 정리한다.
+
 
 # 학습 정리
 
