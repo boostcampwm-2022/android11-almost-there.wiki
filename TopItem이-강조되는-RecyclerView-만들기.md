@@ -99,8 +99,11 @@
 	- for문에서 start가 되는 지점의 경우의 수를 추가한다.
 
 - 구현
+
 	![image](https://user-images.githubusercontent.com/76458724/205908826-9321d80e-2bf3-4e7d-9624-e07587d19aa5.png)
+
 - 동작 화면
+
 	![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/76458724/205909178-6e0d63d7-b527-4159-bf44-91317a459457.gif)
 	
 ## 보완하기 : abstract 클래스로 만들기
