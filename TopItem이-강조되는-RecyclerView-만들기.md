@@ -84,7 +84,8 @@
 		![image](https://user-images.githubusercontent.com/76458724/205901647-5a8f2c06-a033-4aec-b872-7c710129c172.png)
 
 	- 동작 화면은 다음과 같다.(경계선 구분이 안 가서 색을 좀 입혔다)
-		![ezgif com-gif-maker](https://user-images.githubusercontent.com/76458724/205902269-31cd5558-723e-4ea7-b29a-f9a6f995f22a.gif)
+
+	  ![ezgif com-gif-maker](https://user-images.githubusercontent.com/76458724/205902269-31cd5558-723e-4ea7-b29a-f9a6f995f22a.gif)
 
 - margin은 적용됐는데 마지막은 여전히 하이라이트되지 않았다. 왜일까?
 - 두 가지 원인이 있었다.
