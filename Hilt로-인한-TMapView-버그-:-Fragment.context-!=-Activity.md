@@ -38,9 +38,9 @@ java.lang.ClassCastException: dagger.hilt.android.internal.managers.ViewComponen
 
 은 무슨
 
-> 우리 앱에서 `MapView`는 여기저기서 쓰이는데.. 항상 Hilt 관련 코드에 있던 `@AndroidEntryPoint`를 마음대로 빼줘도 되는 걸까?
+> 우리 앱에서 `MapView`는 여기저기서 쓰이는데.. `@AndroidEntryPoint`를 다른 Fragment에서 ViewModel과 사용하게 되면?
 
-- 코드를 차근차근 뜯어보고, 알게 된 내용을 정리한다.
+코드를 차근차근 뜯어보고, 알게 된 내용을 정리해보자!
 
 </br>
 
