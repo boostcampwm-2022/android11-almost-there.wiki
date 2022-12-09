@@ -38,83 +38,58 @@ Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는
 
 와 해결
 
+</br>
+
+</br>
+
 은 무슨
 
 > 우리 앱에서 `MapView`는 여기저기서 쓰이는데.. 항상 Hilt 관련 코드에 있던 `@AndroidEntryPoint`를 마음대로 빼줘도 되는 걸까?
 
-멘토링을 통해서 이 문제는 “`Dagger` 이해도 부족”이라는 결론이 나왔다.
 
-주입하는 거는 막 했으면서 정작 `@AndroidEntryPoint`가 정확하게 뭐하는지도 몰랐다는 것.
+# 코드 살펴보기
 
-그냥 쉽네~ 하고 사용방법만 쓱 익히고 온 상태라 이 사태가 발생했다는 것이다….
+뱅크샐러드의 기술 블로그에서 확인한 바로는,
+해당 오류는 `Fragment.context != Activity` 때문이라고 하는데, 
+왜 TMapView에서 발생하게 된 것인가?
 
-그래서 학습 목표는 “이 문제를 알 때까지 `Dagger`를 파보고 왜 이런지 분석해보자!”
+## Hilt_Fragment 내부 코드 살펴보기
 
-# 학습 내용
+- 오류를 다시 보면, `ViewComponentManager$FragmentContextWrapper`를 `Activity`로 cast 할 수 없다고 한다.
+- Fragment에서 MapView를 사용하고 있기는 한데....
 
-## 공부한 내용 정리
-- 주요 참고 사이트 : [Dagger 기본 사항 | Android 개발자 | Android Developers](https://developer.android.com/training/dependency-injection/dagger-basics?hl=ko)
-- 기본적으로 Hilt와 비슷함.
+### 기존 사용하던 Fragment는?
+- Fragment는 Activity와 달리 `context`를 상속 받지 않는다.
+- 따라서 Fragment에서 context가 필요한 경우엔(Toast, startActivity 등_ Activity의 context를 사용하게 된다.
 
-### 인스턴스를 만드는 방법(How)을 알려주는 @Inject
+### Hilt의 Fragment 내부 코드 살펴보기
+- 그러나 Hilt의 Fragment는 Activity의 context가 아니다.
+- 다음은 debug된 Hilt_MainFragment.java 내부 코드이다.
+-  getContext를 할 때 `componentContext`를 반환하고 있다.
+![image](https://user-images.githubusercontent.com/76458724/206603598-35d36876-a080-463a-ae3c-422be9ee13ce.png)
 
-```kotlin
-// @Inject lets Dagger know how to create instances of this object
-class UserRepository @Inject constructor(
-    private val localDataSource: UserLocalDataSource,
-    private val remoteDataSource: UserRemoteDataSource
-) { ... }
-```
+-> `componentContext`를 만드는 코드에 가보자
 
-- 위의 코드는 다음을 알려준다.
-	1. UserRepository 인스턴스를 만드는 방법
-	2. 종속 항목은 UserLocalDataSource 및 UserRemoteDataSource
-=> Inject를 해줌으로 어떻게(How) 해주는 건지도 알려준다.
+![image](https://user-images.githubusercontent.com/76458724/206603890-b7872786-71c2-45cb-b8c5-b5361215d53a.png)
+![image](https://user-images.githubusercontent.com/76458724/206604498-01b7b5a4-e976-4743-8fa4-5186fda39968.png)
+![image](https://user-images.githubusercontent.com/76458724/206604820-f0cdbc24-3b24-4cb9-8232-a8dffd326741.png)
+- `FragmentComponentManager`의 `createContextWrapper()`에 super.context() (== Activity.context)와 fragment 자신을 매개변수로 넘겨서 `componentContext`를 생성한다.
+-  이를 받은 `createContextWrapper`는 `ViewComponentManager`에 정의된 `FragmentContextWrapper` 에 생성자를 넘기고 이를 반환한다.
+- componentContext를 init하는 부분에서 주석 처리가 된 부분을 번역하면 다음과 같다.
+> 참고: 이 구성 요소 Context에서 제공하는 LayoutInflater는 SuperFragment의 LayoutInflater에서 복제하는 대신 기본 컨텍스트에서 가져오기 때문에 SuperFragment의 LayoutInflater와 다를 수 있습니다.
 
-### 인스턴스가 어디에 있는지(Where) 알려주는 Graph
-- 그럼 이렇게 Inject로 방법을 알려주는 것만으로 의존성 주입이 가능할까?
-아니다. 어떻게(How) 할 수 있을 지만이 아닌, 어디에(Where) 있는지도 알아야 한다.
+### FragmentContextWrapper?
+- FragmentContextWrapper 생성하는 코드 바로 위에 FragmentContextWrapper가 정의되어있다.
+- 보다시피 ContextWrapper를 상속 받고 있다.
+![image](https://user-images.githubusercontent.com/76458724/206607934-2921b8c5-0869-4631-923b-1c01da2f54d5.png)
+- ContextWrapper의 코드는 다음처럼 `Context`를 상속 받는 것을 알 수 있다.
+![image](https://user-images.githubusercontent.com/76458724/206605132-b21aa6d9-4e4d-4d6e-a699-9df9ca614c69.png)
 
-Dagger 공식 문서에서 다음과 같은 설명이 있다.
+=> 💡 **_Fragment의 `context`를 Hilt에서는 Activity를 사용하지 않고, 자기들만의 `ContextWrapper`라는 것을 만들어 이를 상속받는 `FragmentContextWrapper`를 사용한다._**
 
-> Dagger can create **a graph of the dependencies** in your project that it can use to find out where it should get those dependencies when they are needed. To make Dagger do this, you need to create an interface and annotate it with `@Component`. Dagger creates a container as you would have done with manual dependency injection.
-
-Dagger는 위치를 찾기 위해서 **Application 그래프**라는 걸 생성한다.
-
-![image](https://user-images.githubusercontent.com/76458724/205813225-6a2a5e23-52ba-48d7-9975-3b48abcd6566.png)
-- 출처 : https://developer.android.com/training/dependency-injection/dagger-android#dagger-modules
-
-이 Application 그래프에서 화살표는 인스턴스 간 의존성을 말한다.
-
-- HiltAndroidApp 은 Hilt 코드 생성을 트리거한다.
-- Singleton == 인스턴스 범위를 애플리케이션 컨테이너로 지정하는 주석이다.
-- 애플리케이션 컨테이너에서 항상 같은 인스턴스를 제공
-- 인터페이스나 프로젝트에 포함되지 않은 클래스와 같이 **생성자가 삽입될 수 없는 유형**의 결합을 Hilt 모듈에 포함합니다. ⇒ (@Bind, @Provides)
-- @EntryPoint
-> In those cases, you can create an entry point using the @EntryPoint annotation. An entry point is the boundary between code that is managed by Hilt and code that is not. It is the point where code first enters into the graph of objects that Hilt manages. Entry points allow Hilt to use code that Hilt does not manage to provide dependencies within the dependency graph.
--> 번역 : 이러한 경우 @EntryPoint 주석을 사용하여 진입점을 작성할 수 있다. 진입점은 Hilt가 관리하는 코드와 그렇지 않은 코드 사이의 경계이다. 힐트가 관리하는 객체의 그래프에 코드가 처음 입력되는 지점이다. 진입점을 통해 Hilt는 Hilt가 관리하지 않는 코드를 사용하여 종속성 그래프 내에서 종속성을 제공할 수 있다.
-
-- EntryPoint는 진입점이며, Graph는 의존성 관계를 나타내주고 있다.
-- Container는 HiltAndroidApp 같은 것.
-
-=> 요약
-- 정리하면, Dagger는 Hilt로 선언된 아이들을 서로 찾아내기 위해서 `Graph`로 찾아낸다.
-- Graph에 진입할 때에는 @EntryPoint로 선언된 컴포넌트로 알린다.
-
-### Component hierarchy
-
-![ViewWithFragmentComponent는 FragmentComponent 아래에 있습니다. FragmentComponent 및 ViewComponent는 ActivityComponent 아래에 있습니다. ActivityComponent는 ActivityRetainedComponent 아래에 있습니다. ViewModelComponent는 ActivityRetainedComponent 아래에 있습니다. ActivityRetainedComponent 및 ServiceComponent는 SingletonComponent 아래에 있습니다.](https://developer.android.com/static/images/training/dependency-injection/hilt-hierarchy.svg?hl=ko)
-
-- 해당 내용을 설명한 공식 문서에는 다음처럼 나와있다.
-> 구성 요소에 모듈을 설치하면 해당 구성 요소 또는 구성 요소 계층 구조에서 하위 구성 요소에 있는 다른 바인딩의 종속성으로 해당 바인딩에 액세스할 수 있습니다.
-- [Dagger 사이트](https://dagger.dev/hilt/components.html)에서는 다음처럼 나와있기도 하다.
-> 구성 요소 아래의 화살표는 하위 구성 요소를 가리킵니다. 일반적으로 자식 구성 요소의 바인딩은 상위 구성 요소의 바인딩에 종속될 수 있습니다.
-- 종속된다는 것에 예시를 들면
-  - Fragment에 `@AndroidEntryPoint`를 사용했을 경우 Activity도 `@AndroidEntryPoint` 를 해주어야 한다.
-  - Application을 가장 상위의 @SingleTonComponent로 한다.
-
-## 그렇다면 우리 버그는.....
-<작성중>
+## TMapView의 내부 코드 살펴보기
+- 왜 TMapView를 Fragment에서 쓰면 터지게 될까?
+- TMapView의 내부 코드를 살펴보자.
 
 # 참고 사이트
 - 도움된다는 Dagger 사용법 유튜브
