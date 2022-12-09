@@ -30,11 +30,7 @@ java.lang.ClassCastException: dagger.hilt.android.internal.managers.ViewComponen
 
 > *“Hilt…? 관련 오류인 것 같은데??”*
 
-왠 Hilt? Hilt는 의존성 주입할 때만 대충 사용하면 되지 않았던가?
-
-라고 무심하게 생각하면서 해당 MapView를 띄우던
-
-Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는 것을 확인했다
+설마.. 하고 해당 MapView를 띄우던 Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는 것을 확인했다
 
 와 해결
 
