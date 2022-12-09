@@ -89,7 +89,39 @@ Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는
 
 ## TMapView의 내부 코드 살펴보기
 - 왜 TMapView를 Fragment에서 쓰면 터지게 될까?
-- TMapView의 내부 코드를 살펴보자.
+- 다시 한 번 에러 발생 메시지를 보자.
+![image](https://user-images.githubusercontent.com/76458724/205812877-b8d90b3a-fca2-4efa-b006-604985c45e8d.png)
+- ~~TMapView.java의 207줄에 가보자 -> .java 파일로 변환까지 했는데 찾을 수 없음~~
+- 에러가 발생했다는 onUpdateMyPosition을 가보자!
+
+### onUpdateMyPosition
+![image](https://user-images.githubusercontent.com/76458724/206617739-b1c1d90a-1ca3-4648-8363-88ead60bd02c.png)
+- ouUpdateMyPosition을 호출하는 과정에서 (Activity)로 강제 캐스팅하고 있다.
+- 이 과정에서 Hilt의 ContextWrapper 특성 때문에 이 사단이 발생한 것!
+
+## 해결 방법
+- 그렇다면 어떻게 해야 할까?
+- Fragment에 사용할 때는 xml에 그대로 넣지 말고, 코드에서 context를 직접 넣어서 해주자.
+- 다음처럼 ViewComponentManager.FragmentContextWrapper로 해주어도 되고,
+```kotlin
+fun getActivityContext(context: Context): Context {  
+  return if (context is ViewComponentManager.FragmentContextWrapper) {  
+  context.baseContext  
+  } else context  
+}
+
+TMapView(getActivityContext(requireContext()))
+```
+
+- 혹은 이렇게 해도 동작한다.
+```kotlin
+TMapView(requireActivity())
+```
+
+# 결론
+- 사실은 딱 한 줄 추가되는 코드.
+- 그러나 FragmentContextWrapper라는 새로운 개념과, 외부 라이브러리 코드를 뜯어보지 못해서 처음 봤을 때 이해를 못했던 것 같다.
+- 찾아보면서 내부 코드를 보는 연습을 많이 했다!
 
 # 참고 사이트
 - 도움된다는 Dagger 사용법 유튜브
@@ -102,3 +134,4 @@ Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는
 	- [Android Context](https://developside.tistory.com/103)
 	- [[Android] Context 제대로 알고 사용하자!](https://s2choco.tistory.com/10)
 	- [뱅크샐러드 안드로이드 앱에서 Koin 걷어내고 Hilt로 마이그레이션하기 | 뱅크샐러드](https://blog.banksalad.com/tech/migrate-from-koin-to-hilt/)
+- [온라인으로 .class -> .java 로 변환해주는 사이트](http://www.javadecompilers.com/)
