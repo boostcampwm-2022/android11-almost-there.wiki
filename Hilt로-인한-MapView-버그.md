@@ -40,20 +40,21 @@ Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는
 
 </br>
 
-</br>
-
 은 무슨
 
 > 우리 앱에서 `MapView`는 여기저기서 쓰이는데.. 항상 Hilt 관련 코드에 있던 `@AndroidEntryPoint`를 마음대로 빼줘도 되는 걸까?
 
 - 코드를 차근차근 뜯어보고, 알게 된 내용을 정리한다.
 
+</br>
 
 # 학습 정리
 
 뱅크샐러드의 기술 블로그에서 확인한 바로는,
 해당 오류는 `Fragment.context != Activity` 때문이라고 하는데, 
 왜 TMapView에서 발생하게 된 것인가?
+
+</br>
 
 ## Hilt_Fragment 내부 코드 살펴보기
 
@@ -89,6 +90,8 @@ Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는
 
 > 💡 **_Fragment의 `context`를 Hilt에서는 Activity를 사용하지 않고, 자기들만의 `ContextWrapper`라는 것을 만들어 이를 상속받는 `FragmentContextWrapper`를 사용한다._**
 
+</br>
+
 ## TMapView의 내부 코드 살펴보기
 - 왜 TMapView를 Fragment에서 쓰면 터지게 될까?
 - 다시 한 번 에러 발생 메시지를 보자.
@@ -100,6 +103,8 @@ Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는
 ![image](https://user-images.githubusercontent.com/76458724/206617739-b1c1d90a-1ca3-4648-8363-88ead60bd02c.png)
 - ouUpdateMyPosition을 호출하는 과정에서 (Activity)로 강제 캐스팅하고 있다.
 - 이 과정에서 Hilt의 ContextWrapper 특성 때문에 이 사단이 발생한 것!
+
+</br>
 
 ## 해결 방법
 - 그렇다면 어떻게 해야 할까?
@@ -120,10 +125,14 @@ TMapView(getActivityContext(requireContext()))
 TMapView(requireActivity())
 ```
 
+</br>
+
 # 결론
 - 사실은 딱 한 줄 추가되는 코드.
 - 그러나 FragmentContextWrapper라는 새로운 개념과, 외부 라이브러리 코드를 뜯어보지 못해서 처음 봤을 때 이해를 못했던 것 같다.
 - 찾아보면서 내부 코드를 보는 연습을 많이 했다!
+
+</br>
 
 # 참고 사이트
 - 도움된다는 Dagger 사용법 유튜브
