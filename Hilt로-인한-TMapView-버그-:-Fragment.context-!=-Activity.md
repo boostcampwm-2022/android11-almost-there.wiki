@@ -46,10 +46,6 @@ java.lang.ClassCastException: dagger.hilt.android.internal.managers.ViewComponen
 
 # 학습 정리
 
-뱅크샐러드의 기술 블로그에서 확인한 바로는,
-해당 오류는 `Fragment.context != Activity` 때문이라고 하는데, 
-왜 TMapView에서 발생하게 된 것인가?
-
 </br>
 
 ## Hilt_Fragment 내부 코드 살펴보기
