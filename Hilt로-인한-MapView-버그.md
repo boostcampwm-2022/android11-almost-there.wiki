@@ -47,7 +47,7 @@ Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는
 > 우리 앱에서 `MapView`는 여기저기서 쓰이는데.. 항상 Hilt 관련 코드에 있던 `@AndroidEntryPoint`를 마음대로 빼줘도 되는 걸까?
 
 
-# 코드 살펴보기
+# 학습 정리
 
 뱅크샐러드의 기술 블로그에서 확인한 바로는,
 해당 오류는 `Fragment.context != Activity` 때문이라고 하는데, 
@@ -85,7 +85,7 @@ Fragment의 `@AndroidEntryPoint`를 지워보니까 정상적으로 동작하는
 - ContextWrapper의 코드는 다음처럼 `Context`를 상속 받는 것을 알 수 있다.
 ![image](https://user-images.githubusercontent.com/76458724/206605132-b21aa6d9-4e4d-4d6e-a699-9df9ca614c69.png)
 
-=> 💡 **_Fragment의 `context`를 Hilt에서는 Activity를 사용하지 않고, 자기들만의 `ContextWrapper`라는 것을 만들어 이를 상속받는 `FragmentContextWrapper`를 사용한다._**
+> 💡 **_Fragment의 `context`를 Hilt에서는 Activity를 사용하지 않고, 자기들만의 `ContextWrapper`라는 것을 만들어 이를 상속받는 `FragmentContextWrapper`를 사용한다._**
 
 ## TMapView의 내부 코드 살펴보기
 - 왜 TMapView를 Fragment에서 쓰면 터지게 될까?
