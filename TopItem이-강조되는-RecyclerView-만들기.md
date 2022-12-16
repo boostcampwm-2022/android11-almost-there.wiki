@@ -12,7 +12,7 @@
 >     - ⇒ `onScrollChangeListener` 사용
 
 > ✅ 2. **어떤 뷰가 최상단**에 있는지 알아낼까?
-> - `[LinearLayoutManager](https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.LayoutManager)`를 사용해서 뷰의 위치를 파악하자.
+> - [`LinearLayoutManager`](https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView.LayoutManager)를 사용해서 뷰의 위치를 파악하자.
 > - `Adapter Position`을 찾았으면 이를 기반으로 View를 찾는다.
 - LinearLayoutManager로 최상단에 위치한 View의 Adapter Position을 찾는다.
 - findFirstCompletelyVisibleItemPosition() 사용
