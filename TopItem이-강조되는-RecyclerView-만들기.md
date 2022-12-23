@@ -115,7 +115,9 @@ if (getChildViewHolder(view) is TopItemResizeAdapter.HighlightAble).setHighlight
 
 ## 문제 발생 : 마지막 Item은 영원히 강조되지 않는다.
 > ✅ 마지막 Item은 최상단에 올 일이 없다.
-> RecyclerView에 `paddingBottom` ****혹은 마지막 Item에 `MarginBottom`을 설정하자.
+> 
+> => RecyclerView에 `paddingBottom` ****혹은 마지막 Item에 `MarginBottom`을 설정하자.
+
 ![마지막 Item이 강조되지 않음](notion://www.notion.so/image/https%3A%2F%2Fuser-images.githubusercontent.com%2F76458724%2F205872076-93c0170f-c5f9-407c-8f08-cdf6d33b8c64.gif?id=6633f7f2-1a89-46b2-a03f-ff1df7a8a644&table=block&spaceId=65aeeff6-af9c-46de-b8cd-176592427e27&userId=9f52fc09-e5cb-4d99-b150-be56178a0018&cache=v2)
 - ~~RecyclerView에 paddingBottom을 두고, clipToPadding=false를 쓰는 방법~~
   - 실제로 적용해보면, 하이라이트가 내 뜻대로 적용되지 않는다.
